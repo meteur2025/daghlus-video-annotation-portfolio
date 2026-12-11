@@ -4,822 +4,275 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Daghlus Parsaloi Meteur — AI Data Reviewer, RLHF and LLM Evaluation Specialist, AI Safety Analyst and Data Annotation Expert based in Nairobi, Kenya.">
-  <meta name="theme-color" content="#080d1c">
-  <title>Daghlus Parsaloi Meteur | AI Data Reviewer & LLM Evaluation Specialist</title>
+
+  <meta name="description" content="Official professional portfolio of Daghlus Parsaloi Meteur, AI Data Reviewer, RLHF and LLM Evaluation Specialist based in Kenya.">
+
+  <meta name="theme-color" content="#080d1b">
+
+  <title>Home | Daghlus Parsaloi Meteur</title>
+
+  <link rel="stylesheet" href="style.css">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <style>
-    :root {
-      --bg: #080d1c;
-      --surface: #101a30;
-      --surface-light: #15223d;
-      --text: #f4f6ff;
-      --muted: #a7b2ca;
-      --purple: #a78bfa;
-      --blue: #60a5fa;
-      --border: rgba(167, 139, 250, .18);
-      --gradient: linear-gradient(120deg, #a78bfa, #60a5fa);
-    }
-
-    * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
-
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: "DM Sans", sans-serif;
-      line-height: 1.7;
-    }
-
-    a { color: inherit; text-decoration: none; }
-    button { font: inherit; }
-
-    .container { width: min(1160px, 90%); margin: auto; }
-
-    nav {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(8, 13, 28, .94);
-      backdrop-filter: blur(16px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .nav-inner {
-      min-height: 76px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-    }
-
-    .logo {
-      font-family: "Space Grotesk", sans-serif;
-      font-weight: 700;
-      font-size: 1.15rem;
-      letter-spacing: .5px;
-    }
-
-    .logo span { color: var(--purple); }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 22px;
-      list-style: none;
-      color: var(--muted);
-      font-size: .88rem;
-    }
-
-    .nav-links a:hover { color: var(--purple); }
-
-    .menu-toggle {
-      display: none;
-      background: none;
-      border: 1px solid var(--border);
-      color: white;
-      padding: 8px 12px;
-      border-radius: 8px;
-      cursor: pointer;
-    }
-
-    .hero {
-      min-height: 670px;
-      display: flex;
-      align-items: center;
-      padding: 100px 0;
-      background:
-        radial-gradient(ellipse at 80% 20%, rgba(124, 58, 237, .18), transparent 38%),
-        radial-gradient(ellipse at 10% 80%, rgba(37, 99, 235, .12), transparent 35%);
-    }
-
-    .hero-content { max-width: 900px; }
-
-    .eyebrow {
-      color: var(--purple);
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      font-size: .78rem;
-      margin-bottom: 20px;
-    }
-
-    h1, h2, h3 {
-      font-family: "Space Grotesk", sans-serif;
-      line-height: 1.2;
-    }
-
-    h1 {
-      font-size: clamp(2.7rem, 7vw, 5.3rem);
-      letter-spacing: -2px;
-      margin-bottom: 22px;
-    }
-
-    .gradient-text {
-      background: var(--gradient);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-
-    .hero h2 {
-      font-size: clamp(1.1rem, 2.5vw, 1.65rem);
-      color: #d6dcf0;
-      font-weight: 500;
-      max-width: 800px;
-      margin-bottom: 24px;
-    }
-
-    .hero p {
-      color: var(--muted);
-      max-width: 760px;
-      font-size: 1.05rem;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      margin-top: 32px;
-    }
-
-    .btn {
-      display: inline-flex;
-      justify-content: center;
-      align-items: center;
-      padding: 13px 22px;
-      border-radius: 9px;
-      font-weight: 700;
-      transition: .2s;
-    }
-
-    .btn-primary {
-      color: #080d1c;
-      background: var(--gradient);
-    }
-
-    .btn-outline {
-      border: 1px solid var(--border);
-      color: var(--text);
-    }
-
-    .btn:hover { transform: translateY(-3px); }
-
-    .availability {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      margin-top: 32px;
-      color: #b8c4da;
-      font-size: .9rem;
-    }
-
-    .availability::before {
-      content: "";
-      width: 9px;
-      height: 9px;
-      background: #4ade80;
-      border-radius: 50%;
-    }
-
-    section { padding: 90px 0; }
-
-    .section-heading {
-      margin-bottom: 42px;
-      max-width: 760px;
-    }
-
-    .section-heading h2 {
-      font-size: clamp(2rem, 4vw, 2.8rem);
-      margin-bottom: 14px;
-    }
-
-    .section-heading p { color: var(--muted); }
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1.4fr .8fr;
-      gap: 28px;
-    }
-
-    .panel, .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 28px;
-    }
-
-    .panel p { color: var(--muted); margin-bottom: 15px; }
-
-    .profile-facts {
-      display: grid;
-      gap: 18px;
-    }
-
-    .fact small {
-      display: block;
-      color: var(--purple);
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      font-size: .72rem;
-      font-weight: 700;
-    }
-
-    .fact strong { font-size: .98rem; }
-
-    .competency-grid, .skills-grid, .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
-
-    .card h3 { font-size: 1.12rem; margin-bottom: 13px; }
-
-    .card p, .card li { color: var(--muted); font-size: .92rem; }
-
-    .card ul { padding-left: 18px; }
-    .card li { margin-bottom: 7px; }
-
-    .tag-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .tag {
-      display: inline-block;
-      padding: 8px 13px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      border-radius: 7px;
-      color: #dce3f7;
-      font-size: .85rem;
-    }
-
-    .experience-list {
-      display: grid;
-      gap: 20px;
-    }
-
-    .experience-card {
-      padding: 28px;
-      border-radius: 14px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-    }
-
-    .experience-card h3 { font-size: 1.25rem; margin-bottom: 7px; }
-
-    .company {
-      color: var(--purple);
-      font-weight: 700;
-      margin-bottom: 14px;
-    }
-
-    .experience-card ul { padding-left: 20px; color: var(--muted); }
-    .experience-card li { margin-bottom: 8px; }
-
-    .project-note {
-      color: var(--muted);
-      margin-top: 18px;
-      font-size: .9rem;
-    }
-
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-
-    .gallery-item {
-      overflow: hidden;
-      border-radius: 14px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-    }
-
-    .gallery-item img {
-      display: block;
-      width: 100%;
-      height: 250px;
-      object-fit: cover;
-      transition: transform .35s;
-    }
-
-    .gallery-item:hover img { transform: scale(1.04); }
-
-    .gallery-caption { padding: 17px 19px; }
-    .gallery-caption h3 { font-size: 1rem; margin-bottom: 5px; }
-    .gallery-caption p { color: var(--muted); font-size: .84rem; }
-
-    .education-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
-    }
-
-    .education-card h3 { margin-bottom: 10px; }
-    .education-card p { color: var(--muted); }
-
-    .contact-section {
-      background:
-        radial-gradient(ellipse at 50% 100%, rgba(124, 58, 237, .15), transparent 55%);
-    }
-
-    .contact-panel {
-      text-align: center;
-      padding: 55px 28px;
-      border-radius: 18px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-    }
-
-    .contact-panel h2 {
-      font-size: clamp(2rem, 4vw, 2.8rem);
-      margin-bottom: 16px;
-    }
-
-    .contact-panel p {
-      color: var(--muted);
-      max-width: 650px;
-      margin: 0 auto 25px;
-    }
-
-    .contact-details {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 20px;
-      color: #dce3f7;
-      margin-top: 28px;
-      font-size: .9rem;
-    }
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 28px 0;
-      color: var(--muted);
-      text-align: center;
-      font-size: .85rem;
-    }
-
-    @media (max-width: 850px) {
-      .competency-grid, .skills-grid, .projects-grid, .gallery-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .about-grid { grid-template-columns: 1fr; }
-      .nav-links { gap: 13px; font-size: .8rem; }
-    }
-
-    @media (max-width: 650px) {
-      .menu-toggle { display: block; }
-      .nav-inner { position: relative; }
-      .nav-links {
-        display: none;
-        position: absolute;
-        top: 76px;
-        left: 0;
-        right: 0;
-        padding: 20px;
-        background: #101a30;
-        border: 1px solid var(--border);
-        border-radius: 0 0 12px 12px;
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .nav-links.open { display: flex; }
-      .competency-grid, .skills-grid, .projects-grid, .gallery-grid,
-      .education-grid { grid-template-columns: 1fr; }
-      .hero { min-height: auto; padding: 90px 0; }
-      section { padding: 68px 0; }
-      h1 { letter-spacing: -1px; }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
-  <nav>
-    <div class="container nav-inner">
-      <a href="#home" class="logo">DAGHLUS<span>.</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+  <!-- NAVIGATION -->
+  <header class="site-header">
+    <nav class="navbar container">
+
+      <a href="index.html" class="brand">
+        DAGHLUS<span>.</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        onclick="toggleMenu(this)">
+        ☰
+      </button>
+
       <ul class="nav-links" id="navLinks">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#competencies">Competencies</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#creative-work">Creative Work</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
-    </div>
-  </nav>
+
+    </nav>
+  </header>
 
   <main>
-    <header class="hero" id="home">
-      <div class="container hero-content">
-        <div class="eyebrow">Professional Portfolio · Nairobi, Kenya</div>
-        <h1>DAGHLUS PARSALOI <span class="gradient-text">METEUR</span></h1>
-        <h2>AI Data Reviewer | RLHF &amp; LLM Evaluation Specialist | AI Safety Analyst</h2>
+
+    <!-- HOME INTRODUCTION -->
+    <section class="page-hero">
+      <div class="container">
+
+        <span class="eyebrow">
+          Professional Portfolio · Nairobi, Kenya
+        </span>
+
+        <h1>
+          Daghlus Parsaloi
+          <span>Meteur</span>
+        </h1>
+
+        <h2 style="font-size:clamp(1.1rem, 2.5vw, 1.6rem); margin-bottom:20px; line-height:1.5;">
+          AI Data Reviewer | RLHF &amp; LLM Evaluation Specialist | AI Safety Analyst
+        </h2>
+
         <p>
-          AI Data Annotation and Evaluation Expert with over 6 years of experience
-          supporting machine learning and generative AI systems through annotation,
+          Welcome to my professional portfolio. I am an AI Data Annotation
+          and Evaluation Specialist with over 6 years of experience supporting
+          machine learning and generative AI projects through annotation,
           response evaluation, content review and quality assurance.
         </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#experience">Explore My Experience</a>
-          <a class="btn btn-outline" href="#contact">Contact Me</a>
-        </div>
-        <div class="availability">Immediately available for new opportunities</div>
-      </div>
-    </header>
 
-    <section id="about">
-      <div class="container">
-        <div class="section-heading">
-          <div class="eyebrow">Professional Profile</div>
-          <h2>About <span class="gradient-text">Me</span></h2>
-          <p>Human insight, evidence-based evaluation and quality-focused AI data work.</p>
+        <div style="display:flex; flex-wrap:wrap; gap:14px; margin-top:30px;">
+
+          <a href="about.html" class="button">
+            Explore My Profile
+          </a>
+
+          <a href="contact.html" class="button button-secondary">
+            Get In Touch
+          </a>
+
         </div>
 
-        <div class="about-grid">
-          <div class="panel">
-            <p>
-              I am an AI Data Reviewer, RLHF and LLM Evaluation Specialist, and
-              Data Annotation Expert with over 6 years of experience supporting
-              machine learning and generative AI systems.
-            </p>
-            <p>
-              My experience includes evaluating large language model outputs for
-              factual accuracy, relevance, safety, reasoning quality and policy
-              compliance using evidence-based analysis.
-            </p>
-            <p>
-              I work across prompt-response scoring, comparative ranking,
-              hallucination detection, AI safety evaluation, screenshot analysis
-              and human-in-the-loop model improvement.
-            </p>
-            <p>
-              I am comfortable working remotely with international teams,
-              following detailed guidelines and maintaining quality under strict
-              delivery deadlines.
-            </p>
-          </div>
-
-          <div class="panel profile-facts">
-            <div class="fact">
-              <small>Location</small>
-              <strong>Nairobi, Kenya</strong>
-            </div>
-            <div class="fact">
-              <small>Professional Focus</small>
-              <strong>AI Evaluation &amp; Data Quality</strong>
-            </div>
-            <div class="fact">
-              <small>Experience</small>
-              <strong>Over 6 Years</strong>
-            </div>
-            <div class="fact">
-              <small>Work Preference</small>
-              <strong>Remote · Freelance · Contract</strong>
-            </div>
-            <div class="fact">
-              <small>Languages</small>
-              <strong>English, Kiswahili and Oromo</strong>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="competencies">
-      <div class="container">
-        <div class="section-heading">
-          <div class="eyebrow">What I Do</div>
-          <h2>Core <span class="gradient-text">Competencies</span></h2>
-          <p>Specialised capabilities across AI training, evaluation, safety and quality assurance.</p>
-        </div>
-
-        <div class="competency-grid">
-          <article class="card">
-            <h3>AI Data Annotation</h3>
-            <ul>
-              <li>AI data annotation and labeling</li>
-              <li>Human-in-the-loop evaluation</li>
-              <li>Ground truth validation</li>
-              <li>Content review and validation</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>LLM &amp; RLHF Evaluation</h3>
-            <ul>
-              <li>AI response evaluation and ranking</li>
-              <li>RLHF and preference evaluation</li>
-              <li>Prompt and response assessment</li>
-              <li>Generative AI evaluation</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>AI Safety &amp; Quality</h3>
-            <ul>
-              <li>AI safety and Trust &amp; Safety review</li>
-              <li>Red teaming and adversarial testing</li>
-              <li>Hallucination and error detection</li>
-              <li>Quality assurance and quality control</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>Analysis &amp; Verification</h3>
-            <ul>
-              <li>Fact verification</li>
-              <li>Screenshot and interface analysis</li>
-              <li>Reasoning quality assessment</li>
-              <li>Technical documentation</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>Professional Skills</h3>
-            <ul>
-              <li>Critical thinking and problem solving</li>
-              <li>Task prioritisation</li>
-              <li>Time management</li>
-              <li>Remote collaboration</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>Prompt Assessment</h3>
-            <ul>
-              <li>Prompt engineering</li>
-              <li>Prompt-response scoring</li>
-              <li>Comparative ranking</li>
-              <li>Policy compliance assessment</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills">
-      <div class="container">
-        <div class="section-heading">
-          <div class="eyebrow">Tools &amp; Technology</div>
-          <h2>Technical <span class="gradient-text">Skills</span></h2>
-          <p>Digital platforms and productivity tools used in remote data and evaluation workflows.</p>
-        </div>
-
-        <div class="skills-grid">
-          <article class="card">
-            <h3>Office &amp; Productivity</h3>
-            <div class="tag-list">
-              <span class="tag">Microsoft Word</span>
-              <span class="tag">Excel</span>
-              <span class="tag">PowerPoint</span>
-              <span class="tag">Outlook</span>
-              <span class="tag">Google Docs</span>
-              <span class="tag">Google Sheets</span>
-              <span class="tag">Google Drive</span>
-              <span class="tag">Google Meet</span>
-            </div>
-          </article>
-
-          <article class="card">
-            <h3>AI &amp; Data Workflows</h3>
-            <div class="tag-list">
-              <span class="tag">AI Annotation Platforms</span>
-              <span class="tag">Evaluation Platforms</span>
-              <span class="tag">Data Validation</span>
-              <span class="tag">Quality Control</span>
-              <span class="tag">Web Application Testing</span>
-              <span class="tag">Online Research</span>
-            </div>
-          </article>
-
-          <article class="card">
-            <h3>Communication &amp; Collaboration</h3>
-            <div class="tag-list">
-              <span class="tag">Slack</span>
-              <span class="tag">Microsoft Teams</span>
-              <span class="tag">Zoom</span>
-              <span class="tag">Discord</span>
-              <span class="tag">Cloud Work Environments</span>
-              <span class="tag">CRM Dashboards</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="experience">
-      <div class="container">
-        <div class="section-heading">
-          <div class="eyebrow">Career History</div>
-          <h2>Professional <span class="gradient-text">Experience</span></h2>
-          <p>Contract and project-based experience across AI data, computer vision, language and model evaluation.</p>
-        </div>
-
-        <div class="experience-list">
-          <article class="experience-card">
-            <h3>AI Video Data Reviewer &amp; AI Task Contributor</h3>
-            <div class="company">Micro1 · May 2025 – June 2026</div>
-            <ul>
-              <li>Reviewed and evaluated video-based AI training data according to project guidelines and quality standards.</li>
-              <li>Performed content evaluation, annotation and quality assessment tasks to support AI model development.</li>
-              <li>Identified errors, inconsistencies and quality issues using evidence-based analysis.</li>
-              <li>Maintained productivity while meeting strict quality and delivery deadlines.</li>
-              <li>Applied reviewer feedback to improve evaluation accuracy and consistency.</li>
-            </ul>
-          </article>
-
-          <article class="experience-card">
-            <h3>AI Data Annotator / Computer Vision Specialist</h3>
-            <div class="company">Remotasks · January 2024 – May 2025</div>
-            <ul>
-              <li>Performed image annotation, object detection, segmentation and labeling for computer vision projects.</li>
-              <li>Maintained high annotation accuracy while following detailed project guidelines.</li>
-              <li>Conducted quality checks to ensure consistency and reliability of labeled datasets.</li>
-            </ul>
-          </article>
-
-          <article class="experience-card">
-            <h3>AI Response Evaluator</h3>
-            <div class="company">Outlier AI · 2022 – 2023</div>
-            <ul>
-              <li>Evaluated AI-generated responses for factual accuracy, relevance, safety, clarity and factual consistency.</li>
-              <li>Conducted comparative ranking and preference evaluation to support LLM training and RLHF workflows.</li>
-              <li>Documented evaluation decisions using structured, evidence-based reasoning.</li>
-              <li>Identified hallucinations, logical inconsistencies and policy violations to improve model performance.</li>
-            </ul>
-          </article>
-
-          <article class="experience-card">
-            <h3>Data Annotation Specialist</h3>
-            <div class="company">Neevo (DefinedCrowd) · 2016 – Present · Contract-Based</div>
-            <ul>
-              <li>Completed speech and text annotation tasks for machine learning applications.</li>
-              <li>Conducted transcription validation and linguistic quality reviews.</li>
-              <li>Ensured data integrity, accuracy and consistency across annotation workflows.</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects">
-      <div class="container">
-        <div class="section-heading">
-          <div class="eyebrow">Selected Contributions</div>
-          <h2>Project <span class="gradient-text">Highlights</span></h2>
-          <p>Areas of contribution across multimodal AI training and evaluation workflows.</p>
-        </div>
-
-        <div class="projects-grid">
-          <article class="card">
-            <h3>Multimodal AI Training Data</h3>
-            <p>Contributed to AI training datasets across text, image, audio and video modalities.</p>
-          </article>
-          <article class="card">
-            <h3>NLP &amp; Computer Vision</h3>
-            <p>Supported language and computer vision model improvement through annotation and evaluation workflows.</p>
-          </article>
-          <article class="card">
-            <h3>AI Quality Assurance</h3>
-            <p>Performed content review and quality assurance for AI systems, identifying hallucinations, inconsistencies and labeling errors.</p>
-          </article>
-        </div>
-        <p class="project-note">
-          These highlights describe areas of professional contribution, not claims of independently owned client projects.
+        <p style="margin-top:25px; font-size:.9rem;">
+          <span style="color:#4ade80;">●</span>
+          Available for remote opportunities
         </p>
+
       </div>
     </section>
 
-    <section id="creative-work">
+    <!-- PROFESSIONAL FOCUS -->
+    <section class="page-content">
+
       <div class="container">
+
         <div class="section-heading">
-          <div class="eyebrow">Visual Portfolio</div>
-          <h2>Creative <span class="gradient-text">Work</span></h2>
-          <p>Selected personal practice samples demonstrating visual creativity and digital design skills.</p>
-        </div>
+          <span class="eyebrow">Professional Focus</span>
 
-        <div class="gallery-grid">
-          <article class="gallery-item">
-            <img src="Screenshot%202026-10-07%20084803.png" alt="Image editing practice sample" loading="lazy">
-            <div class="gallery-caption">
-              <h3>Image Editing</h3>
-              <p>Personal Practice</p>
-            </div>
-          </article>
+          <h2>
+            My Areas of Work
+          </h2>
 
-          <article class="gallery-item">
-            <img src="Screenshot%202026-10-07%20085503.png" alt="Digital illustration practice sample" loading="lazy">
-            <div class="gallery-caption">
-              <h3>Digital Illustration</h3>
-              <p>Personal Practice</p>
-            </div>
-          </article>
-
-          <article class="gallery-item">
-            <img src="Screenshot%202026-10-07%20085800.png" alt="Visual design practice sample" loading="lazy">
-            <div class="gallery-caption">
-              <h3>Visual Design</h3>
-              <p>Personal Practice</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="education">
-      <div class="container">
-        <div class="section-heading">
-          <div class="eyebrow">Academic Background</div>
-          <h2>Education &amp; <span class="gradient-text">Languages</span></h2>
-        </div>
-
-        <div class="education-grid">
-          <article class="card education-card">
-            <h3>Bachelor of Science in Computer Science (First Class Honours)</h3>
-            <p>Masinde Muliro University of Science and Technology</p>
-            <p>2015–2019</p>
-          </article>
-
-          <article class="card education-card">
-            <h3>Kenya Certificate of Secondary Education (KCSE)</h3>
-            <p>Nakeel Boys High School</p>
-            <p>2014</p>
-          </article>
-
-          <article class="card education-card">
-            <h3>Languages</h3>
-            <p>English — Fluent</p>
-            <p>Kiswahili — Native / Fluent</p>
-            <p>Oromo — Native / Fluent</p>
-          </article>
-
-          <article class="card education-card">
-            <h3>Availability</h3>
-            <p>Immediately available for new AI evaluation, annotation and quality assurance projects.</p>
-            <p>Full-week availability with flexible scheduling based on project requirements.</p>
-            <p>Comfortable working across global time zones and distributed teams.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contact">
-      <div class="container">
-        <div class="contact-panel">
-          <div class="eyebrow">Let's Work Together</div>
-          <h2>Ready to Support Your <span class="gradient-text">AI Projects?</span></h2>
           <p>
-            Available for AI data review, LLM evaluation, RLHF, AI safety,
-            data annotation and quality assurance opportunities.
+            I contribute to AI development and improvement through
+            structured evaluation, accurate annotation and human review.
           </p>
-
-          <div class="hero-actions" style="justify-content:center">
-            <a class="btn btn-primary" href="tel:+254711842260">Call Me</a>
-            <a class="btn btn-outline" href="https://linkedin.com/in/daghlus-meteur-7849b4385" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
-          </div>
-
-          <div class="contact-details">
-            <span>Nairobi, Kenya</span>
-            <span>+254 711 842 260</span>
-            <span>daghlusmeteur@gmail,com</span>
-          </div>
         </div>
+
+        <div class="card-grid">
+
+          <article class="content-card">
+            <h3>AI Data Annotation</h3>
+            <p>
+              Annotation and labeling of text, image, audio and video
+              data for machine learning and computer vision applications.
+            </p>
+          </article>
+
+          <article class="content-card">
+            <h3>LLM Evaluation &amp; RLHF</h3>
+            <p>
+              Assessment of AI-generated responses for factual accuracy,
+              relevance, reasoning, clarity and instruction following.
+            </p>
+          </article>
+
+          <article class="content-card">
+            <h3>AI Safety &amp; Content Review</h3>
+            <p>
+              Reviewing AI outputs for safety, policy compliance,
+              hallucinations and potentially misleading information.
+            </p>
+          </article>
+
+          <article class="content-card">
+            <h3>Quality Assurance</h3>
+            <p>
+              Identifying annotation errors, inconsistencies and
+              quality issues while following project guidelines.
+            </p>
+          </article>
+
+        </div>
+
       </div>
+
     </section>
+
+    <!-- PORTFOLIO NAVIGATION -->
+    <section class="page-content">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">Explore My Portfolio</span>
+
+          <h2>
+            Discover More About My Work
+          </h2>
+
+          <p>
+            Each section of this portfolio has its own dedicated page
+            containing detailed professional information.
+          </p>
+        </div>
+
+        <div class="card-grid">
+
+          <article class="content-card">
+            <h3>About Me</h3>
+            <p>
+              Learn about my professional background, experience,
+              working approach and career focus.
+            </p>
+            <a href="about.html" class="button">View About</a>
+          </article>
+
+          <article class="content-card">
+            <h3>Professional Skills</h3>
+            <p>
+              Explore my AI evaluation competencies, technical
+              capabilities and digital tools.
+            </p>
+            <a href="skills.html" class="button">View Skills</a>
+          </article>
+
+          <article class="content-card">
+            <h3>Work Experience</h3>
+            <p>
+              Review my professional experience across AI annotation,
+              computer vision and LLM evaluation.
+            </p>
+            <a href="experience.html" class="button">View Experience</a>
+          </article>
+
+          <article class="content-card">
+            <h3>Projects &amp; Portfolio</h3>
+            <p>
+              Discover selected areas of contribution and my
+              personal creative practice samples.
+            </p>
+            <a href="projects.html" class="button">View Projects</a>
+          </article>
+
+          <article class="content-card">
+            <h3>Education</h3>
+            <p>
+              View my academic background, qualifications
+              and language abilities.
+            </p>
+            <a href="education.html" class="button">View Education</a>
+          </article>
+
+          <article class="content-card">
+            <h3>Contact</h3>
+            <p>
+              Find my contact information and details about
+              my availability for professional opportunities.
+            </p>
+            <a href="contact.html" class="button">Contact Me</a>
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
   </main>
 
-  <footer>
-    <div class="container">
-      <p>© <span id="year"></span> Daghlus Parsaloi Meteur. Professional Portfolio.</p>
-      <p>AI Data Review · LLM Evaluation · AI Safety · Data Annotation</p>
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <div class="container footer-inner">
+
+      <span>
+        © <span id="year"></span> Daghlus Parsaloi Meteur.
+        All rights reserved.
+      </span>
+
+      <span>
+        AI Evaluation · Data Annotation · AI Safety
+      </span>
+
     </div>
+
   </footer>
 
   <script>
-    const menuToggle = document.getElementById("menuToggle");
-    const navLinks = document.getElementById("navLinks");
+    function toggleMenu(button) {
+      const nav = document.getElementById("navLinks");
+      const isOpen = nav.classList.toggle("open");
 
-    menuToggle.addEventListener("click", () => {
-      navLinks.classList.toggle("open");
-    });
+      button.setAttribute("aria-expanded", isOpen);
+    }
 
-    navLinks.querySelectorAll("a").forEach(link => {
+    document.querySelectorAll("#navLinks a").forEach(link => {
       link.addEventListener("click", () => {
-        navLinks.classList.remove("open");
+        document.getElementById("navLinks").classList.remove("open");
+
+        document.querySelector(".menu-toggle")
+          .setAttribute("aria-expanded", "false");
       });
     });
 
-    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
   </script>
+
 </body>
 </html>
