@@ -2,213 +2,818 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Learn about Daghlus Parsaloi Meteur, AI Data Reviewer and LLM Evaluation Specialist.">
-  <meta name="theme-color" content="#080d1b">
-  <title>About | Daghlus Parsaloi Meteur</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Professional profile, background, experience and qualifications of Daghlus Parsaloi Meteur, AI Data Reviewer and RLHF & LLM Evaluation Specialist.">
+
+    <title>About Me | Daghlus Parsaloi Meteur</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .about-page {
+            width: min(1150px, 90%);
+            margin: auto;
+            padding: 65px 0 90px;
+            color: #edf0fa;
+        }
+
+        .about-hero {
+            padding: 55px 45px;
+            margin-bottom: 55px;
+            border: 1px solid #29334d;
+            border-radius: 18px;
+            background: linear-gradient(120deg, #111b32, #17152f);
+        }
+
+        .about-hero .eyebrow,
+        .about-heading .eyebrow {
+            color: #a99bff;
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+        }
+
+        .about-hero h1 {
+            color: #fff;
+            font-size: clamp(2.4rem, 6vw, 4rem);
+            line-height: 1.15;
+            margin: 18px 0;
+        }
+
+        .about-hero h2 {
+            color: #c1b6ff;
+            font-size: clamp(1.05rem, 2.5vw, 1.45rem);
+            font-weight: 500;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .about-hero p {
+            color: #b9c3d7;
+            max-width: 850px;
+            font-size: 1rem;
+            line-height: 1.9;
+        }
+
+        .about-overview {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 35px;
+        }
+
+        .overview-card {
+            padding: 20px;
+            background: rgba(255,255,255,0.04);
+            border: 1px solid #303a54;
+            border-radius: 11px;
+        }
+
+        .overview-card strong {
+            display: block;
+            color: #c0b5ff;
+            font-size: 1rem;
+            margin-bottom: 7px;
+        }
+
+        .overview-card span {
+            color: #aeb8cc;
+            font-size: 0.85rem;
+            line-height: 1.6;
+        }
+
+        .about-section {
+            margin: 65px 0;
+        }
+
+        .about-heading {
+            margin-bottom: 27px;
+        }
+
+        .about-heading h2 {
+            color: #fff;
+            font-size: clamp(1.8rem, 4vw, 2.4rem);
+            margin: 10px 0;
+        }
+
+        .about-heading p {
+            color: #aeb8cc;
+            max-width: 780px;
+            line-height: 1.8;
+        }
+
+        .about-card {
+            background: #101a2d;
+            border: 1px solid #293650;
+            border-radius: 14px;
+            padding: 30px;
+            min-width: 0;
+        }
+
+        .about-card h3 {
+            color: #fff;
+            font-size: 1.12rem;
+            margin: 0 0 15px;
+        }
+
+        .about-card p {
+            color: #bdc7da;
+            font-size: 0.94rem;
+            line-height: 1.9;
+            margin-bottom: 12px;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px;
+        }
+
+        .about-grid.three-columns {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+
+        .about-list {
+            list-style: none;
+            padding: 0;
+            margin: 15px 0 0;
+        }
+
+        .about-list li {
+            padding: 11px 0;
+            border-bottom: 1px solid #293650;
+            color: #dce3f2;
+            font-size: 0.91rem;
+            line-height: 1.6;
+        }
+
+        .about-list li::before {
+            content: "—";
+            color: #a99bff;
+            margin-right: 10px;
+        }
+
+        .career-card {
+            margin-bottom: 20px;
+            padding: 30px;
+            background: #101a2d;
+            border: 1px solid #293650;
+            border-radius: 14px;
+        }
+
+        .career-date {
+            color: #a99bff;
+            font-size: 0.77rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+        }
+
+        .career-card h3 {
+            color: #fff;
+            font-size: 1.25rem;
+            margin: 12px 0 6px;
+        }
+
+        .career-company {
+            color: #c1b6ff;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .career-card p {
+            color: #b9c3d7;
+            line-height: 1.8;
+        }
+
+        .career-card ul {
+            padding-left: 20px;
+            color: #cbd3e3;
+            line-height: 1.9;
+        }
+
+        .career-card li {
+            padding-left: 5px;
+            margin-bottom: 5px;
+        }
+
+        .career-card li::marker {
+            color: #a99bff;
+        }
+
+        .language-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            padding: 14px 0;
+            border-bottom: 1px solid #293650;
+            color: #e1e7f5;
+        }
+
+        .language-row span:last-child {
+            color: #b9aaff;
+            text-align: right;
+        }
+
+        .about-highlight {
+            padding: 35px;
+            background: linear-gradient(120deg, #17152f, #111b32);
+            border: 1px solid #39335f;
+            border-radius: 15px;
+        }
+
+        .about-highlight h2 {
+            color: #fff;
+            font-size: 1.5rem;
+            margin: 0 0 15px;
+        }
+
+        .about-highlight p {
+            color: #bdc5d8;
+            line-height: 1.9;
+            max-width: 900px;
+        }
+
+        .about-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 25px;
+        }
+
+        @media (max-width: 800px) {
+            .about-grid.three-columns {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 700px) {
+            .about-page {
+                padding-top: 35px;
+            }
+
+            .about-hero {
+                padding: 35px 25px;
+            }
+
+            .about-overview,
+            .about-grid,
+            .about-grid.three-columns {
+                grid-template-columns: 1fr;
+            }
+
+            .about-card,
+            .career-card {
+                padding: 23px;
+            }
+
+            .about-section {
+                margin: 45px 0;
+            }
+
+            .about-highlight {
+                padding: 25px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
 <header class="site-header">
-  <nav class="navbar container">
-    <a href="index.html" class="brand">DAGHLUS<span>.</span></a>
+    <nav class="navbar">
+        <a href="index.html" class="brand">DAGHLUS METEUR</a>
 
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" onclick="toggleMenu(this)">☰</button>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
 
-    <ul class="nav-links" id="navLinks">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html" class="active">About</a></li>
-      <li><a href="skills.html">Skills</a></li>
-      <li><a href="experience.html">Experience</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="education.html">Education</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
 </header>
 
-<main>
+<main class="about-page">
 
-  <section class="page-hero">
-    <div class="container">
-      <span class="eyebrow">Get to Know Me</span>
-      <h1>About <span>Me</span></h1>
-      <p>
-        My professional background, career focus and approach to
-        AI data annotation, evaluation and quality assurance.
-      </p>
-    </div>
-  </section>
+    <!-- PROFESSIONAL INTRODUCTION -->
+    <section class="about-hero">
 
-  <section class="page-content">
-    <div class="container">
+        <span class="eyebrow">PROFESSIONAL PROFILE</span>
 
-      <div class="section-heading">
-        <span class="eyebrow">Professional Profile</span>
-        <h2>Who I Am</h2>
-        <p>
-          An experienced AI data professional focused on accuracy,
-          responsible evaluation and reliable data quality.
-        </p>
-      </div>
+        <h1>Daghlus Parsaloi Meteur</h1>
 
-      <div class="content-card">
-        <h3>Professional Summary</h3>
+        <h2>
+            AI Data Reviewer | RLHF & LLM Evaluation Specialist |
+            AI Safety Analyst
+        </h2>
 
         <p>
-          I am an AI Data Reviewer, RLHF and LLM Evaluation Specialist,
-          and Data Annotation Expert with over 6 years of experience
-          supporting machine learning and generative AI systems.
+            I am an AI Data Reviewer, RLHF and LLM Evaluation Specialist,
+            and Data Annotation Expert with over six years of experience
+            contributing to machine learning and generative AI data workflows.
+            My professional focus includes AI response evaluation, content
+            review, data annotation, quality assurance and validation.
         </p>
 
-        <p style="margin-top:16px;">
-          My professional work includes evaluating large language
-          model outputs for factual accuracy, relevance, safety,
-          reasoning quality and policy compliance.
-        </p>
-
-        <p style="margin-top:16px;">
-          I have experience with prompt-response scoring,
-          comparative ranking, hallucination detection, AI safety
-          evaluation, screenshot analysis and human-in-the-loop
-          model improvement.
-        </p>
-
-        <p style="margin-top:16px;">
-          I am comfortable working remotely with international teams,
-          following detailed project guidelines and maintaining
-          quality while meeting strict delivery deadlines.
-        </p>
-      </div>
-
-    </div>
-  </section>
-
-  <section class="page-content">
-    <div class="container">
-
-      <div class="section-heading">
-        <span class="eyebrow">Professional Approach</span>
-        <h2>How I Work</h2>
         <p>
-          The principles that guide my approach to professional
-          AI evaluation and data work.
+            I evaluate large language model outputs for factual accuracy,
+            relevance, safety, reasoning and policy compliance. My work also
+            involves prompt-response scoring, comparative ranking,
+            hallucination detection, screenshot analysis and
+            Human-in-the-Loop evaluation.
         </p>
-      </div>
 
-      <div class="card-grid">
+        <p>
+            I am comfortable working with international remote teams,
+            following detailed project guidelines and meeting strict
+            quality and delivery requirements.
+        </p>
 
-        <article class="content-card">
-          <h3>Accuracy and Attention to Detail</h3>
-          <p>
-            I carefully examine information, identify inconsistencies
-            and follow project requirements when reviewing data
-            and AI-generated content.
-          </p>
+        <div class="about-overview">
+
+            <div class="overview-card">
+                <strong>6+ Years</strong>
+                <span>Professional experience in AI data and annotation work</span>
+            </div>
+
+            <div class="overview-card">
+                <strong>AI & Evaluation</strong>
+                <span>Annotation, RLHF, LLM review and AI safety</span>
+            </div>
+
+            <div class="overview-card">
+                <strong>Nairobi, Kenya</strong>
+                <span>Available for remote and international opportunities</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROFESSIONAL PROFILE -->
+    <section class="about-section">
+
+        <div class="about-heading">
+            <span class="eyebrow">01 / PROFESSIONAL BACKGROUND</span>
+            <h2>Who I Am</h2>
+            <p>
+                My professional background combines AI data preparation,
+                language model evaluation, visual data review and
+                quality-focused analysis.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <h3>Professional Summary</h3>
+
+            <p>
+                I have worked across different AI-related task environments,
+                supporting the development and evaluation of training data
+                through annotation, review, validation and quality control.
+            </p>
+
+            <p>
+                My experience includes computer vision and multimodal data
+                involving text, images, audio and video. I also evaluate
+                AI-generated content, compare model responses and identify
+                factual errors, inconsistencies, hallucinations and
+                potential policy violations.
+            </p>
+
+            <p>
+                I approach tasks with attention to detail, critical thinking,
+                consistency and a commitment to following established
+                evaluation criteria.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- CORE AREAS -->
+    <section class="about-section">
+
+        <div class="about-heading">
+            <span class="eyebrow">02 / PROFESSIONAL SPECIALISATION</span>
+            <h2>Core Areas of Expertise</h2>
+            <p>
+                The main areas in which I contribute to AI development
+                and evaluation workflows.
+            </p>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-card">
+                <h3>AI Data Annotation</h3>
+                <p>
+                    Labelling, reviewing and validating datasets used
+                    in machine learning and artificial intelligence.
+                </p>
+                <ul class="about-list">
+                    <li>Image and video annotation</li>
+                    <li>Audio and text annotation</li>
+                    <li>Computer vision data review</li>
+                    <li>Multimodal data validation</li>
+                </ul>
+            </div>
+
+            <div class="about-card">
+                <h3>LLM Evaluation & RLHF</h3>
+                <p>
+                    Assessing AI-generated responses against structured
+                    quality and performance criteria.
+                </p>
+                <ul class="about-list">
+                    <li>AI response scoring</li>
+                    <li>Comparative response ranking</li>
+                    <li>Prompt assessment</li>
+                    <li>Reasoning and factual accuracy review</li>
+                </ul>
+            </div>
+
+            <div class="about-card">
+                <h3>AI Safety & Content Review</h3>
+                <p>
+                    Reviewing AI outputs for safety, relevance,
+                    policy compliance and content quality.
+                </p>
+                <ul class="about-list">
+                    <li>AI safety evaluation</li>
+                    <li>Trust and safety review</li>
+                    <li>Content validation</li>
+                    <li>Hallucination and error detection</li>
+                </ul>
+            </div>
+
+            <div class="about-card">
+                <h3>Quality Assurance</h3>
+                <p>
+                    Maintaining data and evaluation quality through
+                    careful review and validation.
+                </p>
+                <ul class="about-list">
+                    <li>Quality control</li>
+                    <li>Ground truth validation</li>
+                    <li>Consistency checks</li>
+                    <li>Technical reporting</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TECHNICAL PROFILE -->
+    <section class="about-section">
+
+        <div class="about-heading">
+            <span class="eyebrow">03 / TECHNICAL PROFILE</span>
+            <h2>Tools & Technical Knowledge</h2>
+            <p>
+                Digital tools, software and work environments
+                included in my professional toolkit.
+            </p>
+        </div>
+
+        <div class="about-grid three-columns">
+
+            <div class="about-card">
+                <h3>Office & Productivity</h3>
+                <ul class="about-list">
+                    <li>Microsoft Word</li>
+                    <li>Microsoft Excel</li>
+                    <li>Microsoft PowerPoint</li>
+                    <li>Microsoft Outlook</li>
+                    <li>Google Docs</li>
+                    <li>Google Sheets</li>
+                    <li>Google Drive</li>
+                    <li>Google Meet</li>
+                </ul>
+            </div>
+
+            <div class="about-card">
+                <h3>AI & Data Environments</h3>
+                <ul class="about-list">
+                    <li>AI annotation platforms</li>
+                    <li>AI evaluation platforms</li>
+                    <li>CRM systems</li>
+                    <li>Dashboard navigation</li>
+                    <li>Web application testing</li>
+                    <li>Data entry and validation</li>
+                    <li>Internet research</li>
+                </ul>
+            </div>
+
+            <div class="about-card">
+                <h3>Digital Collaboration</h3>
+                <ul class="about-list">
+                    <li>Slack</li>
+                    <li>Microsoft Teams</li>
+                    <li>Zoom</li>
+                    <li>Discord</li>
+                    <li>Cloud work environments</li>
+                    <li>Digital file management</li>
+                    <li>Document management</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROFESSIONAL EXPERIENCE -->
+    <section class="about-section">
+
+        <div class="about-heading">
+            <span class="eyebrow">04 / CAREER HISTORY</span>
+            <h2>Professional Experience</h2>
+            <p>
+                My experience across AI data annotation,
+                computer vision, video review and language model evaluation.
+            </p>
+        </div>
+
+        <article class="career-card">
+            <span class="career-date">MAY 2025 – JUNE 2026</span>
+            <h3>AI Video Data Reviewer & AI Task Contributor</h3>
+            <div class="career-company">Micro1</div>
+
+            <p>
+                Reviewed and evaluated video-based AI training data,
+                supporting content evaluation, annotation quality
+                and data consistency.
+            </p>
+
+            <ul>
+                <li>Reviewed and evaluated video data for AI training tasks.</li>
+                <li>Performed content evaluation, annotation and quality checks.</li>
+                <li>Identified errors and inconsistencies in reviewed data.</li>
+                <li>Followed project guidelines and quality requirements.</li>
+                <li>Maintained productivity and met assigned deadlines.</li>
+                <li>Applied reviewer feedback to improve task quality.</li>
+            </ul>
         </article>
 
-        <article class="content-card">
-          <h3>Evidence-Based Evaluation</h3>
-          <p>
-            I use structured reasoning and available evidence
-            to assess AI responses and make consistent
-            evaluation decisions.
-          </p>
+        <article class="career-card">
+            <span class="career-date">JANUARY 2024 – MAY 2025</span>
+            <h3>AI Data Annotator / Computer Vision Specialist</h3>
+            <div class="career-company">Remotasks</div>
+
+            <p>
+                Contributed to computer vision data preparation through
+                image annotation, object identification, segmentation
+                and labelling.
+            </p>
+
+            <ul>
+                <li>Performed image annotation and object detection tasks.</li>
+                <li>Worked on image segmentation and data labelling.</li>
+                <li>Applied annotation guidelines to maintain consistency.</li>
+                <li>Conducted quality checks on completed annotation work.</li>
+                <li>Identified and corrected annotation inaccuracies.</li>
+            </ul>
         </article>
 
-        <article class="content-card">
-          <h3>Quality and Accountability</h3>
-          <p>
-            I value clear guidelines, reliable delivery,
-            quality checks and the application of reviewer
-            feedback.
-          </p>
+        <article class="career-card">
+            <span class="career-date">2022 – 2023</span>
+            <h3>AI Response Evaluator</h3>
+            <div class="career-company">Outlier AI</div>
+
+            <p>
+                Evaluated AI-generated responses using quality criteria
+                covering factual accuracy, relevance, safety, clarity
+                and consistency.
+            </p>
+
+            <ul>
+                <li>Evaluated AI responses for factual accuracy and relevance.</li>
+                <li>Performed comparative response ranking and preference evaluation.</li>
+                <li>Supported Reinforcement Learning from Human Feedback workflows.</li>
+                <li>Identified hallucinations, logical errors and policy violations.</li>
+                <li>Made evidence-based evaluation decisions.</li>
+            </ul>
         </article>
 
-        <article class="content-card">
-          <h3>Remote Collaboration</h3>
-          <p>
-            I am comfortable collaborating with distributed teams,
-            communicating through digital platforms and working
-            across different time zones.
-          </p>
+        <article class="career-card">
+            <span class="career-date">2016 – PRESENT · CONTRACT-BASED</span>
+            <h3>Data Annotation Specialist</h3>
+            <div class="career-company">Neevo (DefinedCrowd)</div>
+
+            <p>
+                Worked on language and speech-related data tasks,
+                supporting the preparation and validation of datasets
+                for technology and AI applications.
+            </p>
+
+            <ul>
+                <li>Performed speech and text annotation tasks.</li>
+                <li>Completed transcription validation and review.</li>
+                <li>Conducted linguistic quality checks.</li>
+                <li>Reviewed data for accuracy and consistency.</li>
+                <li>Maintained data integrity according to task guidelines.</li>
+            </ul>
         </article>
 
-      </div>
+    </section>
 
-    </div>
-  </section>
+    <!-- PROJECT HIGHLIGHTS -->
+    <section class="about-section">
 
-  <section class="page-content">
-    <div class="container">
+        <div class="about-heading">
+            <span class="eyebrow">05 / PROJECT EXPERIENCE</span>
+            <h2>Project Highlights</h2>
+            <p>
+                Areas of contribution across AI training data,
+                model evaluation and content quality workflows.
+            </p>
+        </div>
 
-      <div class="section-heading">
-        <span class="eyebrow">Professional Information</span>
-        <h2>Profile Overview</h2>
-      </div>
+        <div class="about-grid">
 
-      <div class="card-grid">
+            <div class="about-card">
+                <h3>Multimodal AI Training Data</h3>
+                <p>
+                    Contributions involving text, image, audio and
+                    video data annotation, review and validation.
+                </p>
+            </div>
 
-        <article class="content-card">
-          <h3>Location</h3>
-          <p>Nairobi, Kenya</p>
-        </article>
+            <div class="about-card">
+                <h3>NLP & Computer Vision</h3>
+                <p>
+                    Data preparation and quality review supporting
+                    natural language processing and computer vision workflows.
+                </p>
+            </div>
 
-        <article class="content-card">
-          <h3>Professional Experience</h3>
-          <p>Over 6 years</p>
-        </article>
+            <div class="about-card">
+                <h3>AI Response Quality Evaluation</h3>
+                <p>
+                    Evaluation of AI-generated responses for factual
+                    accuracy, relevance, reasoning and consistency.
+                </p>
+            </div>
 
-        <article class="content-card">
-          <h3>Career Specialisation</h3>
-          <p>AI Data Review, RLHF, LLM Evaluation and AI Safety</p>
-        </article>
+            <div class="about-card">
+                <h3>Content Review & Quality Control</h3>
+                <p>
+                    Identification of hallucinations, inconsistencies,
+                    labelling errors and quality issues in reviewed data.
+                </p>
+            </div>
 
-        <article class="content-card">
-          <h3>Work Arrangement</h3>
-          <p>Remote, freelance and contract opportunities</p>
-        </article>
+        </div>
 
-      </div>
+    </section>
 
-      <div style="margin-top:30px;">
-        <a href="experience.html" class="button">Explore My Experience</a>
-        <a href="contact.html" class="button button-secondary">Contact Me</a>
-      </div>
+    <!-- EDUCATION -->
+    <section class="about-section">
 
-    </div>
-  </section>
+        <div class="about-heading">
+            <span class="eyebrow">06 / ACADEMIC BACKGROUND</span>
+            <h2>Education</h2>
+            <p>
+                My academic qualifications and educational background.
+            </p>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-card">
+                <span class="career-date">2015 – 2019</span>
+                <h3>Bachelor of Science in Computer Science</h3>
+                <p>Masinde Muliro University of Science and Technology</p>
+                <p><strong>Qualification:</strong> First Class Honours</p>
+            </div>
+
+            <div class="about-card">
+                <span class="career-date">2014</span>
+                <h3>Kenya Certificate of Secondary Education (KCSE)</h3>
+                <p>Nakeel Boys High School</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- LANGUAGES -->
+    <section class="about-section">
+
+        <div class="about-heading">
+            <span class="eyebrow">07 / COMMUNICATION</span>
+            <h2>Languages</h2>
+            <p>
+                Languages used for communication and professional collaboration.
+            </p>
+        </div>
+
+        <div class="about-card">
+
+            <div class="language-row">
+                <strong>English</strong>
+                <span>Fluent</span>
+            </div>
+
+            <div class="language-row">
+                <strong>Kiswahili</strong>
+                <span>Native / Fluent</span>
+            </div>
+
+            <div class="language-row">
+                <strong>Oromo</strong>
+                <span>Native / Fluent</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROFESSIONAL AVAILABILITY -->
+    <section class="about-section">
+
+        <div class="about-heading">
+            <span class="eyebrow">08 / WORK PREFERENCES</span>
+            <h2>Availability & Professional Strengths</h2>
+            <p>
+                My approach to professional responsibilities and remote work.
+            </p>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-card">
+                <h3>Availability</h3>
+                <ul class="about-list">
+                    <li>Immediately available</li>
+                    <li>Full-week availability</li>
+                    <li>Flexible scheduling</li>
+                    <li>Available across global time zones</li>
+                    <li>Remote, freelance and contract opportunities</li>
+                </ul>
+            </div>
+
+            <div class="about-card">
+                <h3>Professional Strengths</h3>
+                <ul class="about-list">
+                    <li>Critical thinking and problem solving</li>
+                    <li>Attention to detail</li>
+                    <li>Time management and task prioritisation</li>
+                    <li>Technical documentation and reporting</li>
+                    <li>Remote collaboration and communication</li>
+                    <li>Following detailed project guidelines</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CLOSING -->
+    <section class="about-highlight">
+        <h2>Committed to Quality in AI Development</h2>
+
+        <p>
+            I bring together AI data annotation, language model evaluation,
+            quality assurance and analytical skills to contribute to reliable
+            AI workflows. I value accuracy, consistency, professional
+            communication and continuous improvement in every assignment.
+        </p>
+
+        <div class="about-actions">
+            <a href="experience.html" class="button">View Experience</a>
+            <a href="skills.html" class="button button-secondary">Explore Skills</a>
+            <a href="contact.html" class="button button-secondary">Contact Me</a>
+        </div>
+    </section>
 
 </main>
 
 <footer class="site-footer">
-  <div class="container footer-inner">
-    <span>© <span id="year"></span> Daghlus Parsaloi Meteur. All rights reserved.</span>
-    <span>Professional Portfolio | Kenya</span>
-  </div>
+    <div class="footer-inner">
+        <p>© <span id="current-year"></span> Daghlus Parsaloi Meteur. All rights reserved.</p>
+        <p>AI Data Reviewer | RLHF & LLM Evaluation Specialist</p>
+    </div>
 </footer>
 
 <script>
-  function toggleMenu(button) {
-    const nav = document.getElementById("navLinks");
-    const isOpen = nav.classList.toggle("open");
-    button.setAttribute("aria-expanded", isOpen);
-  }
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
 
-  document.querySelectorAll("#navLinks a").forEach(link => {
-    link.addEventListener("click", () => {
-      document.getElementById("navLinks").classList.remove("open");
-      document.querySelector(".menu-toggle").setAttribute("aria-expanded", "false");
+    menuToggle.addEventListener("click", () => {
+        const isOpen = navLinks.classList.toggle("active");
+        menuToggle.setAttribute("aria-expanded", isOpen);
     });
-  });
 
-  document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("current-year").textContent =
+        new Date().getFullYear();
 </script>
 
 </body>
