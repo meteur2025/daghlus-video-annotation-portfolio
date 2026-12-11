@@ -1,0 +1,518 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional career history of Daghlus Parsaloi Meteur in AI data annotation, video review, computer vision and LLM evaluation.">
+    <title>Professional Experience | Daghlus Parsaloi Meteur</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .experience-page {
+            width: min(1150px, 90%);
+            margin: auto;
+            padding: 65px 0 90px;
+            color: #edf0fa;
+        }
+
+        .experience-hero {
+            padding: 55px 45px;
+            margin-bottom: 60px;
+            border: 1px solid #29334d;
+            border-radius: 18px;
+            background: linear-gradient(120deg, #111b32, #17152f);
+        }
+
+        .experience-hero .eyebrow,
+        .experience-heading .eyebrow {
+            color: #a99bff;
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+        }
+
+        .experience-hero h1 {
+            color: #fff;
+            font-size: clamp(2.4rem, 6vw, 4rem);
+            margin: 18px 0;
+        }
+
+        .experience-hero p {
+            max-width: 780px;
+            color: #b9c3d7;
+            line-height: 1.9;
+        }
+
+        .career-overview {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 35px;
+        }
+
+        .overview-card {
+            padding: 20px;
+            background: rgba(255,255,255,0.04);
+            border: 1px solid #303a54;
+            border-radius: 11px;
+        }
+
+        .overview-card strong {
+            display: block;
+            color: #c0b5ff;
+            margin-bottom: 7px;
+        }
+
+        .overview-card span {
+            color: #aeb8cc;
+            font-size: 0.85rem;
+            line-height: 1.6;
+        }
+
+        .experience-heading {
+            margin-bottom: 28px;
+        }
+
+        .experience-heading h2 {
+            color: #fff;
+            font-size: clamp(1.8rem, 4vw, 2.4rem);
+            margin: 10px 0;
+        }
+
+        .experience-heading p {
+            color: #aeb8cc;
+            line-height: 1.8;
+            max-width: 760px;
+        }
+
+        .career-card {
+            background: #101a2d;
+            border: 1px solid #293650;
+            border-radius: 15px;
+            padding: 32px;
+            margin-bottom: 23px;
+            transition: border-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .career-card:hover {
+            border-color: #8173dc;
+            transform: translateY(-3px);
+        }
+
+        .career-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .career-date {
+            color: #a99bff;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+        }
+
+        .career-card h3 {
+            color: #fff;
+            font-size: clamp(1.15rem, 3vw, 1.4rem);
+            margin: 12px 0 7px;
+            line-height: 1.5;
+        }
+
+        .career-company {
+            color: #c1b6ff;
+            font-size: 0.98rem;
+            font-weight: 600;
+        }
+
+        .career-type {
+            padding: 8px 13px;
+            border: 1px solid #39335f;
+            background: #201d3b;
+            color: #c7bcff;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            white-space: nowrap;
+        }
+
+        .career-card > p {
+            color: #b9c3d7;
+            line-height: 1.9;
+            margin: 20px 0;
+        }
+
+        .responsibility-heading {
+            color: #fff;
+            font-size: 0.92rem;
+            margin: 24px 0 12px;
+        }
+
+        .responsibility-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0 28px;
+        }
+
+        .responsibility-list li {
+            position: relative;
+            padding: 12px 0 12px 20px;
+            border-bottom: 1px solid #293650;
+            color: #cbd3e3;
+            font-size: 0.9rem;
+            line-height: 1.65;
+        }
+
+        .responsibility-list li::before {
+            content: "—";
+            position: absolute;
+            left: 0;
+            color: #a99bff;
+        }
+
+        .career-summary {
+            margin-top: 60px;
+            padding: 35px;
+            background: linear-gradient(120deg, #17152f, #111b32);
+            border: 1px solid #39335f;
+            border-radius: 15px;
+        }
+
+        .career-summary h2 {
+            color: #fff;
+            margin: 0 0 15px;
+            font-size: 1.5rem;
+        }
+
+        .career-summary p {
+            color: #bdc5d8;
+            line-height: 1.9;
+            max-width: 850px;
+        }
+
+        .career-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 25px;
+        }
+
+        @media (max-width: 750px) {
+            .experience-page {
+                padding-top: 35px;
+            }
+
+            .experience-hero {
+                padding: 35px 25px;
+            }
+
+            .career-overview {
+                grid-template-columns: 1fr;
+            }
+
+            .career-card {
+                padding: 23px;
+            }
+
+            .career-top {
+                flex-direction: column;
+            }
+
+            .responsibility-list {
+                grid-template-columns: 1fr;
+            }
+
+            .career-summary {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="site-header">
+    <nav class="navbar">
+        <a href="index.html" class="brand">DAGHLUS METEUR</a>
+
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="experience.html" class="active">Experience</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="experience-page">
+
+    <!-- INTRODUCTION -->
+    <section class="experience-hero">
+
+        <span class="eyebrow">CAREER HISTORY</span>
+
+        <h1>Professional Experience</h1>
+
+        <p>
+            My professional journey spans AI data annotation, computer vision,
+            video data review, language model evaluation and quality assurance.
+            Through different project environments, I have contributed to
+            preparing, reviewing and evaluating data used in artificial
+            intelligence workflows.
+        </p>
+
+        <div class="career-overview">
+
+            <div class="overview-card">
+                <strong>6+ Years</strong>
+                <span>Professional experience in AI data and annotation work</span>
+            </div>
+
+            <div class="overview-card">
+                <strong>4 Organisations</strong>
+                <span>Micro1, Remotasks, Outlier AI and Neevo</span>
+            </div>
+
+            <div class="overview-card">
+                <strong>Multiple AI Workflows</strong>
+                <span>Annotation, evaluation, validation and quality review</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CAREER HISTORY -->
+    <section>
+
+        <div class="experience-heading">
+            <span class="eyebrow">01 / EMPLOYMENT HISTORY</span>
+            <h2>My Professional Journey</h2>
+            <p>
+                A detailed overview of my roles, responsibilities
+                and contributions across AI-related work.
+            </p>
+        </div>
+
+        <!-- MICRO1 -->
+        <article class="career-card">
+
+            <div class="career-top">
+                <div>
+                    <span class="career-date">MAY 2025 – JUNE 2026</span>
+                    <h3>AI Video Data Reviewer & AI Task Contributor</h3>
+                    <div class="career-company">Micro1</div>
+                </div>
+
+                <span class="career-type">AI Video Review</span>
+            </div>
+
+            <p>
+                Reviewed and evaluated video-based data used in AI training
+                workflows, with emphasis on annotation quality, accuracy,
+                content evaluation and consistency. Followed project
+                instructions and quality requirements while completing
+                assigned review tasks.
+            </p>
+
+            <h4 class="responsibility-heading">Key Responsibilities</h4>
+
+            <ul class="responsibility-list">
+                <li>Reviewed and evaluated video data for AI training tasks.</li>
+                <li>Performed content evaluation, annotation and quality checks.</li>
+                <li>Identified errors and inconsistencies in reviewed data.</li>
+                <li>Applied project guidelines and quality requirements.</li>
+                <li>Maintained productivity and met assigned deadlines.</li>
+                <li>Applied reviewer feedback to improve task quality.</li>
+            </ul>
+
+        </article>
+
+        <!-- REMOTASKS -->
+        <article class="career-card">
+
+            <div class="career-top">
+                <div>
+                    <span class="career-date">JANUARY 2024 – MAY 2025</span>
+                    <h3>AI Data Annotator / Computer Vision Specialist</h3>
+                    <div class="career-company">Remotasks</div>
+                </div>
+
+                <span class="career-type">Computer Vision</span>
+            </div>
+
+            <p>
+                Contributed to computer vision data preparation through
+                image annotation, object identification, segmentation
+                and labelling. Worked with annotation guidelines to
+                support accuracy and consistency in completed tasks.
+            </p>
+
+            <h4 class="responsibility-heading">Key Responsibilities</h4>
+
+            <ul class="responsibility-list">
+                <li>Performed image annotation and object detection tasks.</li>
+                <li>Worked on image segmentation and data labelling.</li>
+                <li>Applied annotation guidelines to maintain consistency.</li>
+                <li>Conducted quality checks on completed annotation work.</li>
+                <li>Identified and corrected annotation inaccuracies.</li>
+            </ul>
+
+        </article>
+
+        <!-- OUTLIER -->
+        <article class="career-card">
+
+            <div class="career-top">
+                <div>
+                    <span class="career-date">2022 – 2023</span>
+                    <h3>AI Response Evaluator</h3>
+                    <div class="career-company">Outlier AI</div>
+                </div>
+
+                <span class="career-type">LLM Evaluation</span>
+            </div>
+
+            <p>
+                Evaluated AI-generated responses using quality criteria
+                covering factual accuracy, relevance, safety, clarity
+                and consistency. Applied comparative evaluation and
+                evidence-based judgement to assess model outputs.
+            </p>
+
+            <h4 class="responsibility-heading">Key Responsibilities</h4>
+
+            <ul class="responsibility-list">
+                <li>Evaluated AI responses for factual accuracy and relevance.</li>
+                <li>Performed comparative response ranking and preference evaluation.</li>
+                <li>Supported Reinforcement Learning from Human Feedback workflows.</li>
+                <li>Identified hallucinations, logical errors and policy violations.</li>
+                <li>Made evidence-based evaluation decisions.</li>
+                <li>Reviewed responses for clarity, safety and consistency.</li>
+            </ul>
+
+        </article>
+
+        <!-- NEEVO -->
+        <article class="career-card">
+
+            <div class="career-top">
+                <div>
+                    <span class="career-date">2016 – PRESENT · CONTRACT-BASED</span>
+                    <h3>Data Annotation Specialist</h3>
+                    <div class="career-company">Neevo (DefinedCrowd)</div>
+                </div>
+
+                <span class="career-type">Speech & Text Data</span>
+            </div>
+
+            <p>
+                Worked on language and speech-related data tasks,
+                supporting the preparation and validation of datasets
+                for technology and AI applications.
+            </p>
+
+            <h4 class="responsibility-heading">Key Responsibilities</h4>
+
+            <ul class="responsibility-list">
+                <li>Performed speech and text annotation tasks.</li>
+                <li>Completed transcription validation and review.</li>
+                <li>Conducted linguistic quality checks.</li>
+                <li>Reviewed data for accuracy and consistency.</li>
+                <li>Maintained data integrity according to task guidelines.</li>
+            </ul>
+
+        </article>
+
+    </section>
+
+    <!-- PROFESSIONAL EXPERIENCE AREAS -->
+    <section style="margin-top: 65px;">
+
+        <div class="experience-heading">
+            <span class="eyebrow">02 / PROFESSIONAL EXPOSURE</span>
+            <h2>Experience Across AI Workflows</h2>
+            <p>
+                My career has involved different stages of data preparation,
+                model evaluation and quality review.
+            </p>
+        </div>
+
+        <div class="career-overview">
+
+            <div class="overview-card">
+                <strong>Data Preparation</strong>
+                <span>Annotation, labelling and dataset validation.</span>
+            </div>
+
+            <div class="overview-card">
+                <strong>Model Evaluation</strong>
+                <span>AI response assessment, ranking and RLHF.</span>
+            </div>
+
+            <div class="overview-card">
+                <strong>Quality Review</strong>
+                <span>Accuracy checks, error identification and consistency.</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CLOSING -->
+    <section class="career-summary">
+
+        <h2>Professional Commitment</h2>
+
+        <p>
+            Across my professional roles, I have focused on accuracy,
+            quality, consistency and adherence to project requirements.
+            I bring practical experience in AI data workflows and a
+            commitment to producing dependable work in remote and
+            collaborative environments.
+        </p>
+
+        <div class="career-actions">
+            <a href="skills.html" class="button">Explore My Skills</a>
+            <a href="projects.html" class="button button-secondary">View Projects</a>
+            <a href="contact.html" class="button button-secondary">Contact Me</a>
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <p>© <span id="current-year"></span> Daghlus Parsaloi Meteur. All rights reserved.</p>
+        <p>AI Data Reviewer | RLHF & LLM Evaluation Specialist</p>
+    </div>
+</footer>
+
+<script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+
+    menuToggle.addEventListener("click", () => {
+        const isOpen = navLinks.classList.toggle("active");
+        menuToggle.setAttribute("aria-expanded", isOpen);
+    });
+
+    document.getElementById("current-year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
