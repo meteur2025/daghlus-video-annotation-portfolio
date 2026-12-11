@@ -1,0 +1,458 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Project highlights and representative work by Daghlus Parsaloi Meteur, AI Data Reviewer and RLHF & LLM Evaluation Specialist.">
+    <title>Projects | Daghlus Parsaloi Meteur</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .projects-page {
+            --project-accent: #9b8cff;
+            padding-bottom: 80px;
+        }
+
+        .projects-hero {
+            padding: 85px 8% 65px;
+            background: linear-gradient(135deg, #101832, #171332);
+            border-bottom: 1px solid rgba(155, 140, 255, 0.15);
+        }
+
+        .projects-hero-inner,
+        .projects-section {
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        .projects-hero .eyebrow {
+            color: var(--project-accent);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .projects-hero h1 {
+            color: #fff;
+            font-size: clamp(36px, 5vw, 55px);
+            line-height: 1.15;
+            margin: 15px 0;
+        }
+
+        .projects-hero p {
+            color: #b9bfd1;
+            max-width: 760px;
+            line-height: 1.9;
+            font-size: 16px;
+        }
+
+        .projects-section {
+            padding: 65px 8% 0;
+        }
+
+        .projects-heading {
+            margin-bottom: 28px;
+        }
+
+        .projects-heading span {
+            color: var(--project-accent);
+            text-transform: uppercase;
+            letter-spacing: 1.8px;
+            font-size: 11px;
+            font-weight: 700;
+        }
+
+        .projects-heading h2 {
+            color: #fff;
+            font-size: 29px;
+            margin: 9px 0;
+        }
+
+        .projects-heading p {
+            color: #aeb6ca;
+            line-height: 1.8;
+            max-width: 760px;
+        }
+
+        .contribution-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .contribution-card {
+            background: #10182b;
+            border: 1px solid rgba(155, 140, 255, 0.15);
+            border-radius: 16px;
+            padding: 27px;
+        }
+
+        .contribution-card h3 {
+            color: #fff;
+            font-size: 18px;
+            margin: 0 0 12px;
+        }
+
+        .contribution-card p {
+            color: #aeb6ca;
+            line-height: 1.8;
+            margin: 0;
+            font-size: 14px;
+        }
+
+        .project-gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .gallery-card {
+            overflow: hidden;
+            border-radius: 16px;
+            background: #10182b;
+            border: 1px solid rgba(155, 140, 255, 0.17);
+        }
+
+        .gallery-card img {
+            display: block;
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            background: #171f34;
+        }
+
+        .gallery-card-content {
+            padding: 21px;
+        }
+
+        .gallery-card-content h3 {
+            color: #fff;
+            font-size: 17px;
+            margin: 0 0 9px;
+        }
+
+        .gallery-card-content p {
+            color: #aeb6ca;
+            font-size: 13px;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        .sample-label {
+            display: inline-block;
+            color: #c4baff;
+            background: rgba(155, 140, 255, 0.12);
+            padding: 6px 10px;
+            border-radius: 20px;
+            font-size: 11px;
+            margin-bottom: 13px;
+        }
+
+        .project-note {
+            background: #10182b;
+            border: 1px solid rgba(155, 140, 255, 0.15);
+            border-radius: 16px;
+            padding: 28px;
+        }
+
+        .project-note h3 {
+            color: #fff;
+            margin-top: 0;
+        }
+
+        .project-note p {
+            color: #aeb6ca;
+            line-height: 1.9;
+            margin-bottom: 0;
+        }
+
+        .projects-cta {
+            margin-top: 65px;
+            padding: 38px;
+            border-radius: 18px;
+            text-align: center;
+            background: linear-gradient(135deg, #171d3b, #21183f);
+            border: 1px solid rgba(155, 140, 255, 0.2);
+        }
+
+        .projects-cta h2 {
+            color: #fff;
+            margin-top: 0;
+        }
+
+        .projects-cta p {
+            color: #b9bfd1;
+            line-height: 1.8;
+            max-width: 650px;
+            margin: 0 auto 22px;
+        }
+
+        .projects-cta .button {
+            display: inline-block;
+            margin: 5px;
+            text-decoration: none;
+        }
+
+        @media (max-width: 800px) {
+            .project-gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .projects-hero {
+                padding: 65px 6% 45px;
+            }
+
+            .projects-section {
+                padding: 48px 6% 0;
+            }
+
+            .contribution-grid,
+            .project-gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-card img {
+                height: 250px;
+            }
+
+            .projects-cta {
+                padding: 28px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body class="projects-page">
+
+<header class="site-header">
+    <nav class="navbar">
+        <a href="index.html" class="brand">DAGHLUS<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="experience.html">Experience</a>
+            <a href="projects.html" class="active">Projects</a>
+            <a href="education.html">Education</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+    <section class="projects-hero">
+        <div class="projects-hero-inner">
+            <span class="eyebrow">Professional Portfolio</span>
+            <h1>Project Highlights</h1>
+            <p>
+                An overview of my experience contributing to AI training,
+                multimodal data annotation, LLM response evaluation,
+                quality assurance, and visual creative work. My focus is
+                on accuracy, consistency, reliable evaluation, and
+                high-quality data.
+            </p>
+        </div>
+    </section>
+
+    <section class="projects-section">
+        <div class="projects-heading">
+            <span>01 / AI and Data Work</span>
+            <h2>Areas of Project Contribution</h2>
+            <p>
+                The following areas represent the types of projects and
+                tasks I have contributed to through professional
+                annotation, evaluation, and review work.
+            </p>
+        </div>
+
+        <div class="contribution-grid">
+
+            <article class="contribution-card">
+                <h3>Multimodal AI Training Data</h3>
+                <p>
+                    Contributed to text, image, audio, and video data
+                    annotation and review, supporting the preparation
+                    and evaluation of training data for AI systems.
+                </p>
+            </article>
+
+            <article class="contribution-card">
+                <h3>Computer Vision and Image Annotation</h3>
+                <p>
+                    Worked with image annotation tasks involving object
+                    detection, segmentation, visual labeling, and
+                    quality checks to maintain consistency with
+                    annotation guidelines.
+                </p>
+            </article>
+
+            <article class="contribution-card">
+                <h3>LLM Response Evaluation and RLHF</h3>
+                <p>
+                    Evaluated AI-generated responses for factual
+                    accuracy, relevance, clarity, safety, and
+                    instruction-following. Applied comparative
+                    evaluation and preference ranking.
+                </p>
+            </article>
+
+            <article class="contribution-card">
+                <h3>AI Safety and Content Review</h3>
+                <p>
+                    Reviewed AI-generated content for potential
+                    policy violations, misleading information,
+                    inappropriate responses, and other quality
+                    concerns.
+                </p>
+            </article>
+
+            <article class="contribution-card">
+                <h3>Quality Assurance and Validation</h3>
+                <p>
+                    Checked annotation and evaluation outputs for
+                    errors, inconsistencies, missing information,
+                    and compliance with project instructions.
+                </p>
+            </article>
+
+            <article class="contribution-card">
+                <h3>Data Accuracy and Error Detection</h3>
+                <p>
+                    Identified hallucinations, reasoning issues,
+                    incorrect labels, and inconsistencies to support
+                    dependable AI evaluation and data quality.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="projects-section">
+        <div class="projects-heading">
+            <span>02 / Visual Creative Work</span>
+            <h2>Visual Work Samples</h2>
+            <p>
+                A selection of personal practice samples demonstrating
+                visual editing, digital illustration, and design work.
+                These examples are presented separately from my
+                professional AI data annotation experience.
+            </p>
+        </div>
+
+        <div class="project-gallery">
+
+            <article class="gallery-card">
+                <img
+                    src="Screenshot%202026-10-07%20084803.png"
+                    alt="Image editing practice sample"
+                    loading="lazy"
+                >
+                <div class="gallery-card-content">
+                    <span class="sample-label">Personal Practice</span>
+                    <h3>Image Editing</h3>
+                    <p>
+                        A visual editing sample demonstrating image
+                        refinement, composition, and attention to
+                        visual detail.
+                    </p>
+                </div>
+            </article>
+
+            <article class="gallery-card">
+                <img
+                    src="Screenshot%202026-10-07%20085503.png"
+                    alt="Digital illustration practice sample"
+                    loading="lazy"
+                >
+                <div class="gallery-card-content">
+                    <span class="sample-label">Personal Practice</span>
+                    <h3>Digital Illustration</h3>
+                    <p>
+                        An illustration sample showing creative
+                        exploration, visual presentation, and
+                        digital artwork development.
+                    </p>
+                </div>
+            </article>
+
+            <article class="gallery-card">
+                <img
+                    src="Screenshot%202026-10-07%20085800.png"
+                    alt="Visual design practice sample"
+                    loading="lazy"
+                >
+                <div class="gallery-card-content">
+                    <span class="sample-label">Personal Practice</span>
+                    <h3>Visual Design</h3>
+                    <p>
+                        A design sample demonstrating layout,
+                        presentation, and the use of visual
+                        elements to communicate ideas.
+                    </p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="projects-section">
+        <div class="projects-heading">
+            <span>03 / Working Approach</span>
+            <h2>My Approach to Project Quality</h2>
+        </div>
+
+        <div class="project-note">
+            <h3>Accuracy, consistency, and attention to detail</h3>
+            <p>
+                I approach each assignment by understanding its
+                guidelines, applying the required evaluation criteria,
+                checking outputs carefully, and maintaining consistency
+                throughout the task. I value clear documentation,
+                evidence-based decisions, constructive feedback, and
+                meeting project deadlines.
+            </p>
+        </div>
+
+        <div class="projects-cta">
+            <h2>Explore My Professional Background</h2>
+            <p>
+                Learn more about my technical capabilities,
+                professional experience, and academic background.
+            </p>
+            <a href="experience.html" class="button">View Experience</a>
+            <a href="skills.html" class="button button-secondary">Explore Skills</a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <p>© <span id="currentYear"></span> Daghlus Parsaloi Meteur. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("show");
+    });
+
+    document.getElementById("currentYear").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
