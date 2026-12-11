@@ -4,138 +4,228 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Professional skills and technical competencies of Daghlus Parsaloi Meteur.">
-    <title>Professional Skills | Daghlus Parsaloi Meteur</title>
+    <meta name="description" content="Professional skills and expertise of Daghlus Parsaloi Meteur in AI data annotation, LLM evaluation, RLHF and AI safety.">
+    <title>Skills & Expertise | Daghlus Parsaloi Meteur</title>
     <link rel="stylesheet" href="style.css">
 
     <style>
-        .skills-page {
-            width: min(1120px, 92%);
-            margin: 0 auto;
-            padding: 55px 0 85px;
+        .expertise-page {
+            width: min(1150px, 90%);
+            margin: auto;
+            padding: 65px 0 90px;
+            color: #edf0fa;
         }
 
-        .skills-intro {
-            max-width: 760px;
-            margin-bottom: 45px;
+        .expertise-hero {
+            padding: 55px 45px;
+            margin-bottom: 65px;
+            border: 1px solid #29334d;
+            border-radius: 18px;
+            background: linear-gradient(120deg, #111b32, #17152f);
         }
 
-        .skills-intro h1 {
-            font-size: clamp(2.3rem, 5vw, 3.8rem);
-            margin: 10px 0 15px;
+        .expertise-hero .eyebrow {
+            color: #a99bff;
+            letter-spacing: 3px;
+            font-size: 0.76rem;
+            font-weight: 700;
         }
 
-        .skills-intro p {
-            line-height: 1.8;
-            color: #aeb8ce;
+        .expertise-hero h1 {
+            font-size: clamp(2.5rem, 6vw, 4.2rem);
+            line-height: 1.1;
+            margin: 18px 0;
+            color: #fff;
         }
 
-        .skills-section {
-            margin: 55px 0;
+        .expertise-hero p {
+            max-width: 720px;
+            color: #b9c3d7;
+            line-height: 1.9;
+            font-size: 1.02rem;
         }
 
-        .skills-section-heading {
-            margin-bottom: 22px;
+        .expertise-overview {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 35px;
         }
 
-        .skills-section-heading .number {
-            color: #a393ff;
-            font-size: 0.78rem;
+        .overview-item {
+            padding: 18px;
+            background: rgba(255,255,255,0.04);
+            border: 1px solid #303a54;
+            border-radius: 10px;
+        }
+
+        .overview-item strong {
+            display: block;
+            color: #c0b5ff;
+            font-size: 1rem;
+            margin-bottom: 5px;
+        }
+
+        .overview-item span {
+            color: #aeb8cc;
+            font-size: 0.83rem;
+        }
+
+        .expertise-heading {
+            margin-bottom: 28px;
+        }
+
+        .expertise-heading .eyebrow {
+            color: #a99bff;
+            font-size: 0.76rem;
             font-weight: 700;
             letter-spacing: 2px;
-            text-transform: uppercase;
         }
 
-        .skills-section-heading h2 {
-            font-size: clamp(1.5rem, 3vw, 2rem);
-            margin: 9px 0;
-            color: #ffffff;
+        .expertise-heading h2 {
+            color: #fff;
+            font-size: clamp(1.8rem, 4vw, 2.4rem);
+            margin: 10px 0;
         }
 
-        .skills-section-heading p {
-            color: #aeb8ce;
-            line-height: 1.7;
-            max-width: 720px;
+        .expertise-heading p {
+            color: #aeb8cc;
+            line-height: 1.8;
+            max-width: 700px;
         }
 
-        .skills-card-grid {
+        .expertise-grid {
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 20px;
+            gap: 22px;
         }
 
-        .skills-card {
-            background: #111a2e;
-            border: 1px solid #29344e;
-            border-radius: 15px;
-            padding: 25px;
+        .expertise-card {
+            background: #101a2d;
+            border: 1px solid #293650;
+            border-radius: 14px;
+            padding: 30px;
             min-width: 0;
+            transition: border-color 0.2s ease, transform 0.2s ease;
         }
 
-        .skills-card h3 {
-            color: #ffffff;
-            font-size: 1.08rem;
-            margin: 0 0 20px;
+        .expertise-card:hover {
+            border-color: #8173dc;
+            transform: translateY(-3px);
         }
 
-        .skills-items {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 11px;
+        .expertise-card.wide {
+            grid-column: 1 / -1;
         }
 
-        .skill-item {
+        .card-topline {
             display: flex;
             align-items: center;
-            min-height: 44px;
-            padding: 10px 12px;
-            border-radius: 8px;
-            background: #192540;
-            border: 1px solid #303d5b;
-            color: #e1e7f5;
-            font-size: 0.88rem;
-            font-weight: 500;
-            line-height: 1.45;
-            overflow-wrap: anywhere;
+            gap: 15px;
+            margin-bottom: 17px;
         }
 
-        .skill-item::before {
-            content: "✓";
-            color: #a393ff;
-            font-weight: 800;
-            margin-right: 9px;
+        .card-number {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 43px;
+            height: 43px;
             flex-shrink: 0;
-        }
-
-        .skills-note {
-            margin-top: 35px;
-            padding: 25px;
-            border-left: 3px solid #8b7cff;
             border-radius: 10px;
-            background: #111a2e;
-            color: #c5cee0;
-            line-height: 1.8;
+            background: #252044;
+            color: #c2b7ff;
+            font-size: 0.9rem;
+            font-weight: 700;
         }
 
-        @media (max-width: 700px) {
-            .skills-card-grid {
-                grid-template-columns: 1fr;
-            }
+        .expertise-card h3 {
+            color: #fff;
+            font-size: 1.18rem;
+            margin: 0;
+        }
 
-            .skills-items {
-                grid-template-columns: 1fr;
-            }
+        .expertise-card .card-description {
+            color: #aeb8cc;
+            line-height: 1.7;
+            font-size: 0.91rem;
+            margin-bottom: 20px;
+        }
 
-            .skills-page {
+        .expertise-list {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            column-gap: 25px;
+        }
+
+        .expertise-list span {
+            display: block;
+            padding: 12px 0;
+            border-bottom: 1px solid #293650;
+            color: #dce3f2;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .expertise-list span::before {
+            content: "—";
+            color: #a99bff;
+            margin-right: 9px;
+        }
+
+        .professional-note {
+            margin-top: 55px;
+            padding: 35px;
+            border-radius: 14px;
+            background: #17152f;
+            border: 1px solid #39335f;
+        }
+
+        .professional-note h2 {
+            color: #fff;
+            margin: 0 0 12px;
+            font-size: 1.4rem;
+        }
+
+        .professional-note p {
+            color: #bdc5d8;
+            line-height: 1.9;
+            max-width: 850px;
+            margin: 0;
+        }
+
+        @media (max-width: 750px) {
+            .expertise-page {
                 padding-top: 35px;
             }
 
-            .skills-section {
-                margin: 40px 0;
+            .expertise-hero {
+                padding: 35px 25px;
+                margin-bottom: 45px;
             }
 
-            .skills-card {
-                padding: 20px;
+            .expertise-overview {
+                grid-template-columns: 1fr;
+            }
+
+            .expertise-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .expertise-card.wide {
+                grid-column: auto;
+            }
+
+            .expertise-card {
+                padding: 23px;
+            }
+
+            .expertise-list {
+                grid-template-columns: 1fr;
+            }
+
+            .professional-note {
+                padding: 25px;
             }
         }
     </style>
@@ -143,238 +233,295 @@
 
 <body>
 
-    <header class="site-header">
-        <nav class="navbar">
-            <a href="index.html" class="brand">DAGHLUS METEUR</a>
+<header class="site-header">
+    <nav class="navbar">
+        <a href="index.html" class="brand">DAGHLUS METEUR</a>
 
-            <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
-                ☰
-            </button>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
 
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="skills.html" class="active">Skills</a></li>
-                <li><a href="experience.html">Experience</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="education.html">Education</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html" class="active">Skills</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
 
-    <main class="skills-page">
+<main class="expertise-page">
 
-        <section class="skills-intro">
-            <p class="eyebrow">PROFESSIONAL CAPABILITIES</p>
-            <h1>Skills & Expertise</h1>
+    <section class="expertise-hero">
+        <span class="eyebrow">PROFESSIONAL CAPABILITIES</span>
+
+        <h1>Skills & Expertise</h1>
+
+        <p>
+            A combination of AI data annotation, language model evaluation,
+            quality assurance and analytical capabilities. My work focuses
+            on evaluating AI systems and maintaining accuracy, consistency
+            and quality throughout data workflows.
+        </p>
+
+        <div class="expertise-overview">
+            <div class="overview-item">
+                <strong>AI Data</strong>
+                <span>Annotation & validation</span>
+            </div>
+
+            <div class="overview-item">
+                <strong>LLM Evaluation</strong>
+                <span>RLHF & response assessment</span>
+            </div>
+
+            <div class="overview-item">
+                <strong>Quality & Safety</strong>
+                <span>Review & compliance</span>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="expertise-heading">
+            <span class="eyebrow">AREAS OF EXPERTISE</span>
+            <h2>Professional Competencies</h2>
             <p>
-                My professional capabilities span AI data annotation,
-                large language model evaluation, RLHF, AI safety,
-                quality assurance and digital productivity tools.
-                These skills support accurate and reliable AI workflows.
+                Core capabilities developed through AI data, annotation
+                and evaluation work.
             </p>
-        </section>
+        </div>
 
-        <section class="skills-section">
-            <div class="skills-section-heading">
-                <span class="number">01 / Core Competencies</span>
-                <h2>AI Data Annotation & Labelling</h2>
-                <p>Preparing, reviewing and validating high-quality AI training data.</p>
-            </div>
+        <div class="expertise-grid">
 
-            <div class="skills-card">
-                <div class="skills-items">
-                    <span class="skill-item">AI Data Annotation</span>
-                    <span class="skill-item">Data Labelling</span>
-                    <span class="skill-item">Image Annotation</span>
-                    <span class="skill-item">Video Annotation</span>
-                    <span class="skill-item">Audio Annotation</span>
-                    <span class="skill-item">Text Annotation</span>
-                    <span class="skill-item">Computer Vision</span>
-                    <span class="skill-item">NLP Data Review</span>
-                    <span class="skill-item">Ground Truth Validation</span>
-                    <span class="skill-item">Human-in-the-Loop Evaluation</span>
-                    <span class="skill-item">Multimodal Data Review</span>
+            <article class="expertise-card">
+                <div class="card-topline">
+                    <span class="card-number">01</span>
+                    <h3>AI Data Annotation</h3>
                 </div>
-            </div>
-        </section>
 
-        <section class="skills-section">
-            <div class="skills-section-heading">
-                <span class="number">02 / Language Model Evaluation</span>
-                <h2>LLM Evaluation & RLHF</h2>
-                <p>Assessing AI-generated responses for accuracy, relevance, reasoning and usefulness.</p>
-            </div>
+                <p class="card-description">
+                    Preparing, labelling, reviewing and validating
+                    training data for artificial intelligence systems.
+                </p>
 
-            <div class="skills-card">
-                <div class="skills-items">
-                    <span class="skill-item">LLM Evaluation</span>
-                    <span class="skill-item">RLHF</span>
-                    <span class="skill-item">AI Response Evaluation</span>
-                    <span class="skill-item">Prompt Assessment</span>
-                    <span class="skill-item">Comparative Ranking</span>
-                    <span class="skill-item">Preference Ranking</span>
-                    <span class="skill-item">Generative AI Evaluation</span>
-                    <span class="skill-item">Prompt Engineering</span>
-                    <span class="skill-item">Reasoning Assessment</span>
-                    <span class="skill-item">Factual Accuracy Review</span>
-                    <span class="skill-item">Hallucination Detection</span>
+                <div class="expertise-list">
+                    <span>AI Data Annotation</span>
+                    <span>Data Labelling</span>
+                    <span>Image Annotation</span>
+                    <span>Video Annotation</span>
+                    <span>Audio Annotation</span>
+                    <span>Text Annotation</span>
+                    <span>Computer Vision</span>
+                    <span>NLP Data Review</span>
+                    <span>Ground Truth Validation</span>
+                    <span>Human-in-the-Loop Evaluation</span>
+                    <span>Multimodal Data Review</span>
                 </div>
-            </div>
-        </section>
+            </article>
 
-        <section class="skills-section">
-            <div class="skills-section-heading">
-                <span class="number">03 / Trust & Reliability</span>
-                <h2>AI Safety & Quality Assurance</h2>
-                <p>Reviewing AI outputs and data against quality, safety and policy requirements.</p>
-            </div>
-
-            <div class="skills-card">
-                <div class="skills-items">
-                    <span class="skill-item">AI Safety Review</span>
-                    <span class="skill-item">Trust & Safety</span>
-                    <span class="skill-item">Content Review</span>
-                    <span class="skill-item">Red Teaming</span>
-                    <span class="skill-item">Adversarial Testing</span>
-                    <span class="skill-item">Policy Compliance</span>
-                    <span class="skill-item">Quality Assurance</span>
-                    <span class="skill-item">Quality Control</span>
-                    <span class="skill-item">Content Validation</span>
-                    <span class="skill-item">Error Detection</span>
-                    <span class="skill-item">Consistency Checks</span>
+            <article class="expertise-card">
+                <div class="card-topline">
+                    <span class="card-number">02</span>
+                    <h3>LLM Evaluation & RLHF</h3>
                 </div>
-            </div>
-        </section>
 
-        <section class="skills-section">
-            <div class="skills-section-heading">
-                <span class="number">04 / Analytical Capabilities</span>
-                <h2>Analysis & Verification</h2>
-                <p>Applying critical thinking and evidence-based judgement to complex data and AI outputs.</p>
-            </div>
+                <p class="card-description">
+                    Assessing AI-generated responses for factual accuracy,
+                    relevance, reasoning and overall quality.
+                </p>
 
-            <div class="skills-card">
-                <div class="skills-items">
-                    <span class="skill-item">Critical Thinking</span>
-                    <span class="skill-item">Fact Verification</span>
-                    <span class="skill-item">Evidence-Based Evaluation</span>
-                    <span class="skill-item">Screenshot Analysis</span>
-                    <span class="skill-item">UI Analysis</span>
-                    <span class="skill-item">Data Validation</span>
-                    <span class="skill-item">Error Identification</span>
-                    <span class="skill-item">Problem Solving</span>
-                    <span class="skill-item">Technical Documentation</span>
-                    <span class="skill-item">Reporting</span>
+                <div class="expertise-list">
+                    <span>LLM Evaluation</span>
+                    <span>Reinforcement Learning from Human Feedback</span>
+                    <span>AI Response Evaluation</span>
+                    <span>Prompt Assessment</span>
+                    <span>Comparative Ranking</span>
+                    <span>Preference Ranking</span>
+                    <span>Generative AI Evaluation</span>
+                    <span>Prompt Engineering</span>
+                    <span>Reasoning Assessment</span>
+                    <span>Factual Accuracy Review</span>
+                    <span>Hallucination Detection</span>
                 </div>
-            </div>
-        </section>
+            </article>
 
-        <section class="skills-section">
-            <div class="skills-section-heading">
-                <span class="number">05 / Technical Knowledge</span>
-                <h2>Tools & Technical Skills</h2>
-                <p>Software, platforms and digital environments used in professional workflows.</p>
-            </div>
+            <article class="expertise-card">
+                <div class="card-topline">
+                    <span class="card-number">03</span>
+                    <h3>AI Safety & Quality Assurance</h3>
+                </div>
 
-            <div class="skills-card-grid">
+                <p class="card-description">
+                    Evaluating content and AI outputs against quality,
+                    safety and policy requirements.
+                </p>
 
-                <div class="skills-card">
+                <div class="expertise-list">
+                    <span>AI Safety Review</span>
+                    <span>Trust & Safety</span>
+                    <span>Content Review</span>
+                    <span>Red Teaming</span>
+                    <span>Adversarial Testing</span>
+                    <span>Policy Compliance</span>
+                    <span>Quality Assurance</span>
+                    <span>Quality Control</span>
+                    <span>Content Validation</span>
+                    <span>Error Detection</span>
+                    <span>Consistency Checks</span>
+                </div>
+            </article>
+
+            <article class="expertise-card">
+                <div class="card-topline">
+                    <span class="card-number">04</span>
+                    <h3>Analysis & Verification</h3>
+                </div>
+
+                <p class="card-description">
+                    Applying structured analysis and evidence-based
+                    judgement to data and AI-generated content.
+                </p>
+
+                <div class="expertise-list">
+                    <span>Critical Thinking</span>
+                    <span>Fact Verification</span>
+                    <span>Evidence-Based Evaluation</span>
+                    <span>Screenshot Analysis</span>
+                    <span>UI Analysis</span>
+                    <span>Data Validation</span>
+                    <span>Error Identification</span>
+                    <span>Problem Solving</span>
+                    <span>Technical Documentation</span>
+                    <span>Reporting</span>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="skills-section" style="margin-top: 65px;">
+        <div class="expertise-heading">
+            <span class="eyebrow">TECHNICAL CAPABILITIES</span>
+            <h2>Tools & Technology</h2>
+            <p>
+                Software, platforms and digital tools used in professional
+                and remote working environments.
+            </p>
+        </div>
+
+        <div class="expertise-grid">
+
+            <article class="expertise-card">
+                <div class="card-topline">
+                    <span class="card-number">05</span>
                     <h3>Office & Productivity</h3>
-                    <div class="skills-items">
-                        <span class="skill-item">Microsoft Word</span>
-                        <span class="skill-item">Microsoft Excel</span>
-                        <span class="skill-item">PowerPoint</span>
-                        <span class="skill-item">Outlook</span>
-                        <span class="skill-item">Google Docs</span>
-                        <span class="skill-item">Google Sheets</span>
-                        <span class="skill-item">Google Drive</span>
-                        <span class="skill-item">Google Meet</span>
-                    </div>
                 </div>
 
-                <div class="skills-card">
+                <div class="expertise-list">
+                    <span>Microsoft Word</span>
+                    <span>Microsoft Excel</span>
+                    <span>Microsoft PowerPoint</span>
+                    <span>Microsoft Outlook</span>
+                    <span>Google Docs</span>
+                    <span>Google Sheets</span>
+                    <span>Google Drive</span>
+                    <span>Google Meet</span>
+                </div>
+            </article>
+
+            <article class="expertise-card">
+                <div class="card-topline">
+                    <span class="card-number">06</span>
                     <h3>AI & Data Platforms</h3>
-                    <div class="skills-items">
-                        <span class="skill-item">AI Annotation Platforms</span>
-                        <span class="skill-item">AI Evaluation Platforms</span>
-                        <span class="skill-item">CRM Systems</span>
-                        <span class="skill-item">Dashboard Navigation</span>
-                        <span class="skill-item">Web Application Testing</span>
-                        <span class="skill-item">Data Entry</span>
-                        <span class="skill-item">Data Validation</span>
-                        <span class="skill-item">Online Research</span>
-                    </div>
                 </div>
 
-                <div class="skills-card">
-                    <h3>Communication & Collaboration</h3>
-                    <div class="skills-items">
-                        <span class="skill-item">Slack</span>
-                        <span class="skill-item">Microsoft Teams</span>
-                        <span class="skill-item">Zoom</span>
-                        <span class="skill-item">Discord</span>
-                        <span class="skill-item">Cloud Work Environments</span>
-                        <span class="skill-item">Digital File Management</span>
-                        <span class="skill-item">Document Management</span>
-                    </div>
+                <div class="expertise-list">
+                    <span>AI Annotation Platforms</span>
+                    <span>AI Evaluation Platforms</span>
+                    <span>CRM Systems</span>
+                    <span>Dashboard Navigation</span>
+                    <span>Web Application Testing</span>
+                    <span>Data Entry</span>
+                    <span>Data Validation</span>
+                    <span>Online Research</span>
+                </div>
+            </article>
+
+            <article class="expertise-card">
+                <div class="card-topline">
+                    <span class="card-number">07</span>
+                    <h3>Communication & Digital Tools</h3>
                 </div>
 
-            </div>
-        </section>
-
-        <section class="skills-section">
-            <div class="skills-section-heading">
-                <span class="number">06 / Professional Strengths</span>
-                <h2>Workplace Skills</h2>
-                <p>Professional habits that support dependable work across remote and distributed teams.</p>
-            </div>
-
-            <div class="skills-card">
-                <div class="skills-items">
-                    <span class="skill-item">Attention to Detail</span>
-                    <span class="skill-item">Time Management</span>
-                    <span class="skill-item">Task Prioritisation</span>
-                    <span class="skill-item">Deadline Management</span>
-                    <span class="skill-item">Remote Collaboration</span>
-                    <span class="skill-item">Professional Communication</span>
-                    <span class="skill-item">Adaptability</span>
-                    <span class="skill-item">Independent Working</span>
-                    <span class="skill-item">Guideline Adherence</span>
-                    <span class="skill-item">Continuous Improvement</span>
+                <div class="expertise-list">
+                    <span>Slack</span>
+                    <span>Microsoft Teams</span>
+                    <span>Zoom</span>
+                    <span>Discord</span>
+                    <span>Cloud Work Environments</span>
+                    <span>Digital File Management</span>
+                    <span>Document Management</span>
                 </div>
-            </div>
-        </section>
+            </article>
 
-        <div class="skills-note">
-            <strong>My professional approach</strong><br>
-            I combine attention to detail, structured evaluation and
-            quality-focused review to support reliable AI data and
-            model evaluation workflows.
+            <article class="expertise-card">
+                <div class="card-topline">
+                    <span class="card-number">08</span>
+                    <h3>Professional Strengths</h3>
+                </div>
+
+                <div class="expertise-list">
+                    <span>Attention to Detail</span>
+                    <span>Time Management</span>
+                    <span>Task Prioritisation</span>
+                    <span>Deadline Management</span>
+                    <span>Remote Collaboration</span>
+                    <span>Professional Communication</span>
+                    <span>Adaptability</span>
+                    <span>Independent Working</span>
+                    <span>Guideline Adherence</span>
+                    <span>Continuous Improvement</span>
+                </div>
+            </article>
+
         </div>
+    </section>
 
-    </main>
+    <section class="professional-note">
+        <h2>My Professional Approach</h2>
+        <p>
+            I approach AI data and evaluation tasks with attention to detail,
+            structured judgement and a strong focus on quality. I value
+            accuracy, consistency, clear documentation and adherence to
+            project guidelines when contributing to AI development workflows.
+        </p>
+    </section>
 
-    <footer class="site-footer">
-        <div class="footer-inner">
-            <p>© <span id="current-year"></span> Daghlus Parsaloi Meteur. All rights reserved.</p>
-            <p>AI Data Reviewer | RLHF & LLM Evaluation Specialist</p>
-        </div>
-    </footer>
+</main>
 
-    <script>
-        const menuToggle = document.querySelector(".menu-toggle");
-        const navLinks = document.querySelector(".nav-links");
+<footer class="site-footer">
+    <div class="footer-inner">
+        <p>© <span id="current-year"></span> Daghlus Parsaloi Meteur. All rights reserved.</p>
+        <p>AI Data Reviewer | RLHF & LLM Evaluation Specialist</p>
+    </div>
+</footer>
 
-        menuToggle.addEventListener("click", () => {
-            const isOpen = navLinks.classList.toggle("active");
-            menuToggle.setAttribute("aria-expanded", isOpen);
-        });
+<script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
 
-        document.getElementById("current-year").textContent =
-            new Date().getFullYear();
-    </script>
+    menuToggle.addEventListener("click", () => {
+        const isOpen = navLinks.classList.toggle("active");
+        menuToggle.setAttribute("aria-expanded", isOpen);
+    });
+
+    document.getElementById("current-year").textContent =
+        new Date().getFullYear();
+</script>
 
 </body>
 </html>
